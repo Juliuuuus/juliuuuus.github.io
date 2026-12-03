@@ -1,0 +1,8 @@
+
+.letter.signature{font-family:"Instrument Sans",sans-serif;font-size:clamp(17px,2.1vw,23px);font-style:normal;font-weight:500;letter-spacing:-.02em;line-height:48px;overflow:visible;background:none;border:0;pointer-events:none}
+.signature-glyphs{display:inline-flex;white-space:pre;align-items:center;justify-content:center;pointer-events:none}
+.signature-char{display:inline-block;position:relative;pointer-events:auto;will-change:transform;user-select:none;touch-action:pan-y}
+.signature-char.space{pointer-events:none}
+
+
+.letter-stage{overflow:visible}.play-hero{overflow:clip}.letter.signature{z-index:15}.signature-char{touch-action:none}

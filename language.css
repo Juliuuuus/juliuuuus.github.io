@@ -1,0 +1,12 @@
+.language-picker{position:relative;display:flex;align-items:center;margin-left:-10px}
+.language-toggle{width:40px;height:40px;display:grid;place-items:center;padding:0;border:1px solid #43233826;border-radius:50%;background:#fffaf146;color:var(--ink);transition:background .2s,border-color .2s}
+.language-toggle:hover,.language-toggle[aria-expanded=true]{background:#fffaf1b3;border-color:#43233860}.language-toggle svg{width:19px;height:19px;pointer-events:none}
+.language-options{position:absolute;top:calc(100% + 17px);right:0;min-width:154px;padding:6px;border:1px solid #fffdf7;border-radius:14px;background:#fff8edf2;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);box-shadow:0 10px 32px #4323381c;display:grid;gap:2px;z-index:10}
+.language-options[hidden]{display:none}.language-options button{display:flex;justify-content:space-between;align-items:center;gap:20px;min-height:42px;width:100%;padding:8px 12px;border:0;border-radius:9px;color:var(--ink);background:none;font:500 14px "Instrument Sans",sans-serif;text-align:left;white-space:nowrap}.language-options button:hover,.language-options button:focus-visible{background:#4323380a}.language-options button[aria-pressed=true]{color:var(--orange);background:#c43d160a}.language-options button[aria-pressed=true]::after{content:'✓';font-size:14px}
+@media(max-width:700px){.floating-nav nav{gap:16px}.floating-nav.is-scrolled nav{gap:10px;left:calc(100% - 12px)}.language-picker{margin-left:0}.language-toggle{width:32px;height:32px}.language-toggle svg{width:17px;height:17px}.floating-nav .brand{width:32px}.floating-nav.is-scrolled .brand{left:10px}.language-options{top:calc(100% + 17px)}}
+@media(max-width:370px){.floating-nav nav{gap:11px;font-size:12px}.floating-nav.is-scrolled nav{gap:6px;font-size:12px;left:calc(100% - 8px)}.floating-nav .brand{width:27px}.floating-nav.is-scrolled .brand{left:8px}.language-toggle{width:30px;height:30px}}
+
+
+@media(max-width:370px){.floating-nav.is-scrolled nav{gap:2px}.floating-nav.is-scrolled nav a{padding:0}.floating-nav .brand{width:24px}.language-toggle{width:28px;height:30px}}
+
+.language-toggle,.language-toggle:hover,.language-toggle[aria-expanded=true]{border:0;background:transparent;border-radius:0;box-shadow:none}.language-toggle{display:flex;align-items:center;justify-content:center}.language-toggle svg{display:block;flex-shrink:0}.language-toggle:hover,.language-toggle[aria-expanded=true]{color:var(--orange)}

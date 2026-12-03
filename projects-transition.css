@@ -1,0 +1,14 @@
+/* A distinct aubergine chapter, with an edge drawn from the logo's angles. */
+main>.portfolio-work{max-width:none;padding:clamp(78px,8vw,120px) max(5%,calc((100vw - 1440px)/2)) clamp(64px,7vw,100px);border:0;background:transparent;color:var(--paper);overflow:visible;isolation:isolate}
+.portfolio-work::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--ink);clip-path:polygon(0 30px,100% 0,100% calc(100% - 24px),0 100%);pointer-events:none}
+.portfolio-work .portfolio-heading{align-items:flex-end;margin-bottom:38px;gap:32px}
+.portfolio-work .portfolio-heading h2{font-size:clamp(64px,8vw,112px);font-weight:500;line-height:1;letter-spacing:-.06em;color:var(--paper)}
+.portfolio-work .project-filters{padding-bottom:4px;gap:6px}
+.portfolio-work .project-filters button{color:var(--paper);border-color:#fff8ed38;background:transparent;transition:background .2s,border-color .2s}
+.portfolio-work .project-filters button:hover{border-color:#fff8edaa;background:#fff8ed0d}
+.portfolio-work .project-filters button[aria-pressed=true]{background:var(--orange);border-color:var(--orange);color:var(--paper)}
+.portfolio-work .project-filters button:focus-visible,.portfolio-work a:focus-visible{outline:2px solid var(--paper);outline-offset:4px}
+.portfolio-work .projects-empty{min-height:180px;padding:48px 20px 24px;border-top:1px solid #fff8ed30;border-bottom:0;color:#e3d4d7;font-size:16px}
+.portfolio-work .project-card figcaption{color:var(--paper)}
+.portfolio-services{border-top:0}
+@media(max-width:600px){main>.portfolio-work{padding:72px 6% 66px}.portfolio-work::before{clip-path:polygon(0 18px,100% 0,100% calc(100% - 16px),0 100%)}.portfolio-work .portfolio-heading{display:block;margin-bottom:26px}.portfolio-work .portfolio-heading h2{font-size:64px;margin-bottom:28px}.portfolio-work .project-filters{padding:0}.portfolio-work .projects-empty{min-height:150px;padding:34px 0 16px;font-size:15px}}

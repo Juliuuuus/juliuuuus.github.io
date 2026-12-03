@@ -1,0 +1,15 @@
+:root { background:#c43d16; color:#fff8ed; font-family:"Instrument Sans",Arial,sans-serif; }
+* { box-sizing:border-box; }
+body { margin:0; }
+.contact-scene { position:fixed; inset:0; pointer-events:none; }
+.contact-return { position:fixed; left:var(--button-x,50%); top:var(--button-y,80%); transform:translate(-50%,-50%); }
+:is(a,.email):focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+.email { background:transparent; text-decoration:underline; }
+.copy-status { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
+.copy-status.visible { width:max-content; height:auto; clip-path:none; bottom:-2em; }
+.copy-field { position:fixed; inset:0; pointer-events:none; overflow:hidden; }
+.copy-word { position:absolute; top:0; left:0; white-space:nowrap; color:#432338; font-size:clamp(28px,4vw,58px); font-weight:600; line-height:1; letter-spacing:-.05em; }
+@media(prefers-reduced-motion:no-preference) {
+  .contact-details { animation:card-arrive .48s ease-out both; }
+  @keyframes card-arrive { from { opacity:0; translate:0 10px; } }
+}

@@ -1,0 +1,3 @@
+/* One cursor pair across the entire page, including links and text. */
+html,body,body *{cursor:url('assets/phosphor-pointing.svg') 20 4,pointer!important}
+html.cursor-pressed,html.cursor-pressed body,html.cursor-pressed body *{cursor:url('assets/phosphor-grabbing.svg') 22 22,grabbing!important}
