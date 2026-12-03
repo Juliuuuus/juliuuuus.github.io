@@ -4,7 +4,14 @@ body { margin:0; }
 .contact-scene { position:fixed; inset:0; pointer-events:none; }
 .contact-return { position:fixed; left:var(--button-x,50%); top:var(--button-y,80%); transform:translate(-50%,-50%); }
 :is(a,.email):focus-visible { outline:2px solid currentColor; outline-offset:4px; }
-.email { background:transparent; text-decoration:underline; }
+.email { background:transparent; text-decoration:underline; cursor:pointer; }
+@media (hover:hover) {
+  .email:hover { transform:scale(1.12); }
+}
+.email:focus-visible { transform:scale(1.12); }
+@media (prefers-reduced-motion:no-preference) {
+  .email { transition:transform 160ms ease-out; }
+}
 .copy-status { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; }
 .copy-status.visible { width:max-content; height:auto; clip-path:none; bottom:-2em; }
 .copy-field { position:fixed; inset:0; pointer-events:none; overflow:hidden; }
